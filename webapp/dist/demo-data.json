@@ -1,0 +1,146 @@
+[
+  {
+    "messageId": "msg_0001",
+    "timestamp": "2025-11-01T08:30:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "Hi Ruby. My annual physical revealed elevated blood pressure (145/92) and concerning ApoB levels (125 mg/dL). My family has a history of heart disease and I need to take this seriously. Can Elyx help me address these issues proactively?",
+    "eventType": "Onboarding",
+    "decisionId": "decision_001"
+  },
+  {
+    "messageId": "msg_0002",
+    "timestamp": "2025-11-01T08:45:00Z",
+    "sender": "Ruby (Elyx Concierge)",
+    "senderRole": "Concierge",
+    "message": "Good morning Rohan! Thank you for reaching out to Elyx. I completely understand your concern, especially given your family history. These are exactly the kind of proactive health challenges we excel at addressing. I'm going to coordinate our entire team to support you.",
+    "eventType": "Onboarding",
+    "decisionId": "decision_001"
+  },
+  {
+    "messageId": "msg_0003",
+    "timestamp": "2025-11-01T09:00:00Z",
+    "sender": "Dr. Warren (Elyx Medical)",
+    "senderRole": "Medical Strategist",
+    "message": "Rohan, Dr. Warren here. I've reviewed your lab results and medical history. Your elevated blood pressure and ApoB levels are indeed concerning, but very manageable with the right approach. We'll need a comprehensive strategy targeting both cardiovascular risk factors.",
+    "eventType": "Medical Review",
+    "decisionId": "decision_001"
+  },
+  {
+    "messageId": "msg_0004",
+    "timestamp": "2025-11-01T09:15:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "Dr. Warren, what's the first step? I'm ready to make significant changes but need a clear roadmap. My work schedule is demanding but I can commit 5 hours per week to this.",
+    "eventType": "Goal Setting",
+    "decisionId": "decision_001"
+  },
+  {
+    "messageId": "msg_0005",
+    "timestamp": "2025-11-01T10:00:00Z",
+    "sender": "Advik (Elyx Lifestyle)",
+    "senderRole": "Performance Scientist",
+    "message": "Hi Rohan, Advik here. I'll be managing your performance optimization. First, we need comprehensive data collection. I'm recommending we upgrade your wearable to a Whoop 4.0 for better HRV and recovery tracking. This will be crucial for monitoring your autonomic nervous system.",
+    "eventType": "Technology Setup",
+    "decisionId": "decision_002"
+  },
+  {
+    "messageId": "msg_0006",
+    "timestamp": "2025-11-01T10:30:00Z",
+    "sender": "Carla (Elyx Nutrition)",
+    "senderRole": "Nutritionist",
+    "message": "Rohan, Carla here handling your nutrition strategy. Based on your ApoB levels, we need to focus on anti-inflammatory nutrition. I'll need you to complete a 3-day food log to establish your baseline. Can you start that today?",
+    "eventType": "Nutrition Assessment",
+    "decisionId": "decision_003"
+  },
+  {
+    "messageId": "msg_0007",
+    "timestamp": "2025-11-01T11:00:00Z",
+    "sender": "Rachel (Elyx PT)",
+    "senderRole": "Physiotherapist",
+    "message": "Hi Rohan, Rachel here. I'll be designing your movement protocols. Given your busy schedule, I'm thinking efficient 20-minute morning routines focusing on mobility and strength. We'll start with bodyweight exercises you can do anywhere.",
+    "eventType": "Movement Assessment",
+    "decisionId": "decision_004"
+  },
+  {
+    "messageId": "msg_0008",
+    "timestamp": "2025-11-02T08:00:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "Team, I've been reading about the Mediterranean diet reducing heart disease. Should I switch completely to that approach?",
+    "eventType": "Member Query",
+    "decisionId": null
+  },
+  {
+    "messageId": "msg_0009",
+    "timestamp": "2025-11-02T08:15:00Z",
+    "sender": "Carla (Elyx Nutrition)",
+    "senderRole": "Nutritionist",
+    "message": "Great question! The Mediterranean diet is excellent for cardiovascular health, but I prefer a personalized approach. We'll incorporate Mediterranean principles while adapting to your specific needs, travel schedule, and food preferences. Let's build something sustainable for your lifestyle.",
+    "eventType": "Expert Response",
+    "decisionId": null
+  },
+  {
+    "messageId": "msg_0010",
+    "timestamp": "2025-11-03T17:00:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "I have a business trip to London next week (Nov 6-9). How will this affect our protocols?",
+    "eventType": "Travel Preparation",
+    "decisionId": "decision_005"
+  },
+  {
+    "messageId": "msg_0011",
+    "timestamp": "2025-11-03T17:30:00Z",
+    "sender": "Ruby (Elyx Concierge)",
+    "senderRole": "Concierge",
+    "message": "No problem at all! I'll coordinate a comprehensive travel protocol. This includes jet lag management, hotel gym recommendations, and modified meal timing. Travel is where our personalized approach really shines.",
+    "eventType": "Travel Protocol",
+    "decisionId": "decision_005"
+  },
+  {
+    "messageId": "msg_0012",
+    "timestamp": "2025-11-05T09:00:00Z",
+    "sender": "Dr. Warren (Elyx Medical)",
+    "senderRole": "Medical Strategist",
+    "message": "Rohan, I want to schedule your first comprehensive blood panel for the end of this month. This will include advanced lipid testing (ApoB, Lp(a), particle size) and inflammatory markers. Ruby will coordinate the mobile phlebotomist.",
+    "eventType": "Diagnostic Scheduling",
+    "decisionId": "decision_006"
+  },
+  {
+    "messageId": "msg_0013",
+    "timestamp": "2025-11-06T06:00:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "At Heathrow, about to board. Following the travel protocol - adjusted meal timing yesterday and wearing compression socks. Will test how this affects my energy in London.",
+    "eventType": "Travel Update",
+    "decisionId": "decision_005"
+  },
+  {
+    "messageId": "msg_0014",
+    "timestamp": "2025-11-09T19:00:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "Back from London. Travel protocols helped significantly - felt about 20% better than usual after the flight. The hotel gym workout recommendations were spot-on.",
+    "eventType": "Travel Success",
+    "decisionId": "decision_005"
+  },
+  {
+    "messageId": "msg_0015",
+    "timestamp": "2025-11-15T10:00:00Z",
+    "sender": "Rohan Patel",
+    "senderRole": "Member",
+    "message": "I've been reading about continuous glucose monitors for non-diabetics. Could this help with my optimization goals?",
+    "eventType": "Member Query",
+    "decisionId": null
+  },
+  {
+    "messageId": "msg_0016",
+    "timestamp": "2025-11-15T10:30:00Z",
+    "sender": "Dr. Warren (Elyx Medical)",
+    "senderRole": "Medical Strategist",
+    "message": "Excellent question! CGMs are incredibly valuable for metabolic optimization. They'll show us exactly how different foods affect your glucose response, which is crucial for ApoB management. I recommend we start a 2-week trial next month.",
+    "eventType": "Expert Response",
+    "decisionId": "decision_007"
+  }
+]
